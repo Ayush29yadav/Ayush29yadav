@@ -1,14 +1,4 @@
-<div align="center">
 
-```
-╔═══════════════════════════════════════════════════════════╗
-║  > INITIALIZING PROFILE...                               ║
-║  > LOADING: Ayush Yadav // Cybersecurity Analyst         ║
-║  > STATUS: [ ACTIVE ] [ LEARNING ] [ BUILDING ]          ║
-╚═══════════════════════════════════════════════════════════╝
-```
-
-</div>
 
 <div align="center">
 
